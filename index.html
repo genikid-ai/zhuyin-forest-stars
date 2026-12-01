@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>注音符號 挑戰・森林小動物集星星</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=portal-btn-v1" />
 </head>
 <body class="font-sans">
   <!-- 全螢幕響應式繪本舞台（自動適配 65 吋電子白板、平板與手機） -->
@@ -32,6 +32,16 @@
 
       <!-- ==================== 畫面一：首頁（設定與開始） ==================== -->
       <section id="screen-home" class="screen screen-home active" aria-label="首頁設定">
+        <!-- 左上返回整合首頁按鈕 -->
+        <a
+          class="util-btn home-portal-link"
+          href="https://genikid-ai.github.io/zhuyin-game-portal/"
+          title="回到語文闖關遊樂園首頁"
+        >
+          <span class="util-icon" aria-hidden="true">🎡</span>
+          <span class="util-label">遊樂園首頁</span>
+        </a>
+
         <!-- 右上工具列 -->
         <div class="top-utility-bar home-utility">
           <button id="btn-font-home" class="util-btn" type="button" title="切換注音字體（黑體 / 標楷體）">
