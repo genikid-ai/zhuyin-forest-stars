@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>注音符號 挑戰・森林小動物集星星</title>
-  <link rel="stylesheet" href="styles.css?v=portal-btn-v1" />
+  <link rel="stylesheet" href="styles.css?v=tablet-lift-v1" />
 </head>
+
 <body class="font-sans">
   <!-- 全螢幕響應式繪本舞台（自動適配 65 吋電子白板、平板與手機） -->
   <div id="viewport" class="viewport">
@@ -33,11 +35,8 @@
       <!-- ==================== 畫面一：首頁（設定與開始） ==================== -->
       <section id="screen-home" class="screen screen-home active" aria-label="首頁設定">
         <!-- 左上返回整合首頁按鈕 -->
-        <a
-          class="util-btn home-portal-link"
-          href="https://genikid-ai.github.io/zhuyin-game-portal/"
-          title="回到語文闖關遊樂園首頁"
-        >
+        <a class="util-btn home-portal-link" href="https://genikid-ai.github.io/zhuyin-game-portal/"
+          title="回到語文闖關遊樂園首頁">
           <span class="util-icon" aria-hidden="true">🎡</span>
           <span class="util-label">遊樂園首頁</span>
         </a>
@@ -98,17 +97,21 @@
             <div class="setting-block compact">
               <div class="setting-heading">2. 選擇題數</div>
               <div class="pill-group" id="count-options" role="radiogroup" aria-label="題數選擇">
-                <button class="pill-btn selected" data-count="5" type="button" role="radio" aria-checked="true">⭐ 5 題（預設）</button>
+                <button class="pill-btn selected" data-count="5" type="button" role="radio" aria-checked="true">⭐ 5
+                  題（預設）</button>
                 <button class="pill-btn" data-count="10" type="button" role="radio" aria-checked="false">10 題</button>
-                <button class="pill-btn" data-count="all" type="button" role="radio" aria-checked="false" id="btn-count-all">全部（18 題）</button>
+                <button class="pill-btn" data-count="all" type="button" role="radio" aria-checked="false"
+                  id="btn-count-all">全部（18 題）</button>
               </div>
             </div>
 
             <div class="setting-block compact">
               <div class="setting-heading">3. 出題順序</div>
               <div class="pill-group" id="order-options" role="radiogroup" aria-label="出題順序">
-                <button class="pill-btn selected" data-order="random" type="button" role="radio" aria-checked="true">🎲 隨機出題</button>
-                <button class="pill-btn" data-order="sequential" type="button" role="radio" aria-checked="false">📋 照順序</button>
+                <button class="pill-btn selected" data-order="random" type="button" role="radio" aria-checked="true">🎲
+                  隨機出題</button>
+                <button class="pill-btn" data-order="sequential" type="button" role="radio" aria-checked="false">📋
+                  照順序</button>
               </div>
             </div>
           </div>
@@ -247,7 +250,8 @@
       </section>
 
       <!-- ==================== 返回首頁防誤觸確認視窗 ==================== -->
-      <div id="modal-confirm" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div id="modal-confirm" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+        hidden>
         <div class="modal-card">
           <div class="modal-icon">🏠</div>
           <h3 id="modal-title" class="modal-title">要回到首頁嗎？</h3>
@@ -267,4 +271,5 @@
 
   <script src="app.js"></script>
 </body>
+
 </html>
